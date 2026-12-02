@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Shelf｜タブの本棚",
+  "version": "1.0.0",
+  "description": "作業中のタブをセットで保存し、必要なページだけまとめて開きます。",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "action": {
+    "default_title": "タブの本棚を開く"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
